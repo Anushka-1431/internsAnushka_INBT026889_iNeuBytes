@@ -131,4 +131,4 @@ iNeuBytes-Task-2/
 This project was completed as part of the iNeuBytes internship program.
 
 ## Author
-Adithi
+Raskonda Anushka
